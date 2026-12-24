@@ -74,7 +74,7 @@ B12A01-landing-launchpad/
 
 ## 📋 Project Overview
 
-This project is a desktop landing page created for Programming Hero Assignment 01.  
+This project is a desktop landing page.  
 The goal was to recreate the given design using semantic HTML and CSS only, without any frameworks or JavaScript.
 
 ---
