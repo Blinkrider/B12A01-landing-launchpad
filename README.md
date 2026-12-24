@@ -1,6 +1,4 @@
-# B12A01 Landing Launchpad
-
-> Programming Hero Batch 12 — Assignment 01  
+# Landing Launchpad  
 > A non-responsive landing page built with **HTML & CSS only**.
 
 ---
@@ -8,7 +6,6 @@
 ## 🔗 Links
 
 - 🚀 **Live Site:** [blinkrider.github.io/B12A01-landing-launchpad](https://blinkrider.github.io/B12A01-landing-launchpad/)
-- 📋 **Assignment:** [ProgrammingHero1/B12A01-landing-launchpad](https://github.com/ProgrammingHero1/B12A01-landing-launchpad)
 
 ---
 
